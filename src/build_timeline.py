@@ -37,7 +37,7 @@ def main():
             "start": round(start, 3),
             "dur": round(dur, 3),
             "wav_at": round(start + a.lead, 3),
-            "wav_dur": round(t["duration"], 3),
+            "wav_dur": t["duration"],  # keep full precision (matches reference timeline)
             "wav": t["wav"],
         })
         cursor = start + dur - a.xfade  # next scene starts before this one ends
