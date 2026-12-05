@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1280px; height: 640px; overflow: hidden; }
+  body {
+    position: relative;
+    background:
+      radial-gradient(ellipse 900px 420px at 50% 62%, rgba(0,245,255,0.10), transparent 65%),
+      radial-gradient(ellipse 700px 380px at 18% 20%, rgba(255,60,172,0.08), transparent 60%),
+      radial-gradient(ellipse 700px 380px at 85% 15%, rgba(120,80,255,0.10), transparent 60%),
+      linear-gradient(180deg, #0A0A12 0%, #05050A 100%);
+    font-family: "Noto Sans", sans-serif;
+  }
+
+  /* ── perspective grid floor ── */
+  .floor {
+    position: absolute; left: -30%; right: -30%; bottom: -140px; height: 340px;
+    background:
+      repeating-linear-gradient(90deg, rgba(0,245,255,0.30) 0 2px, transparent 2px 90px),
+      repeating-linear-gradient(0deg,  rgba(0,245,255,0.22) 0 2px, transparent 2px 64px);
+    transform: perspective(420px) rotateX(58deg);
+    transform-origin: 50% 0%;
+    -webkit-mask-image: linear-gradient(180deg, transparent 0%, black 30%, black 100%);
+    filter: drop-shadow(0 0 6px rgba(0,245,255,0.55));
+  }
+  .horizon {
+    position: absolute; left: 0; right: 0; bottom: 178px; height: 3px;
+    background: linear-gradient(90deg, transparent, rgba(0,245,255,0.9) 30%, rgba(255,60,172,0.9) 70%, transparent);
+    filter: blur(1px);
+    box-shadow: 0 0 24px 6px rgba(0,245,255,0.35);
+  }
+
+  /* ── title block ── */
+  .stack { position: absolute; inset: 0; display: flex; flex-direction: column;
+           align-items: center; justify-content: center; text-align: center; }
+  .kicker {
+    font-weight: 700; font-size: 19px; letter-spacing: 9px; color: #00F5FF;
+    text-shadow: 0 0 12px rgba(0,245,255,0.8); margin-bottom: 26px;
+  }
+  h1 {
+    font-weight: 900; font-size: 92px; line-height: 1.02; letter-spacing: 2px;
+    color: #F2F2F7;
+    text-shadow:
+      -4px 0 0 rgba(255,60,172,0.85),   /* magenta fringe */
+       4px 0 0 rgba(0,245,255,0.85),    /* cyan fringe   */
+       0 0 28px rgba(0,245,255,0.55),
+       0 0 70px rgba(255,60,172,0.35);
+  }
+  h1 .l2 { display: block; }
+  .rule {
+    width: 560px; height: 2px; margin: 30px auto 22px;
+    background: linear-gradient(90deg, transparent, #FFD166 25%, #FFD166 75%, transparent);
+    box-shadow: 0 0 14px rgba(255,209,102,0.8);
+  }
+  .tag {
+    font-size: 25px; font-weight: 400; letter-spacing: 1.5px; color: #FFD166;
+    text-shadow: 0 0 14px rgba(255,209,102,0.65);
+  }
+  .badges { margin-top: 34px; display: flex; gap: 18px; }
+  .badge {
+    font-family: "Noto Sans Mono", monospace; font-size: 15px; letter-spacing: 2px;
+    padding: 9px 18px; border-radius: 6px; color: #cfeef2;
+    border: 1px solid rgba(0,245,255,0.55);
+    background: rgba(0,245,255,0.06);
+    box-shadow: 0 0 12px rgba(0,245,255,0.25), inset 0 0 10px rgba(0,245,255,0.08);
+  }
+  .badge.m { border-color: rgba(255,60,172,0.55); color: #f2cfe4;
+             background: rgba(255,60,172,0.06);
+             box-shadow: 0 0 12px rgba(255,60,172,0.25), inset 0 0 10px rgba(255,60,172,0.08); }
+
+  /* ── atmosphere ── */
+  .scanlines {
+    position: absolute; inset: 0; pointer-events: none;
+    background: repeating-linear-gradient(0deg, rgba(0,0,0,0.16) 0 1px, transparent 1px 4px);
+    mix-blend-mode: multiply;
+  }
+  .vignette {
+    position: absolute; inset: 0; pointer-events: none;
+    background: radial-gradient(ellipse 75% 70% at 50% 45%, transparent 55%, rgba(0,0,0,0.55) 100%);
+  }
+  .corner { position: absolute; font-family: "Noto Sans Mono", monospace; font-size: 13px;
+            letter-spacing: 3px; color: rgba(160,180,190,0.55); }
+  .corner.tl { top: 22px; left: 28px; }
+  .corner.br { bottom: 20px; right: 28px; }
+</style>
+</head>
+<body>
+  <div class="floor"></div>
+  <div class="horizon"></div>
+
+  <div class="stack">
+    <div class="kicker">SMF WORKS &nbsp;·&nbsp; OPEN RECIPE</div>
+    <h1>LOCAL MOTION<span class="l2">GRAPHICS</span></h1>
+    <div class="rule"></div>
+    <div class="tag">narrated videos, made entirely on your own hardware</div>
+    <div class="badges">
+      <div class="badge">QWEN4 · DGX SPARK</div>
+      <div class="badge m">FISH AUDIO DRAMA 3</div>
+      <div class="badge">PYTHON + FFMPEG</div>
+    </div>
+  </div>
+
+  <div class="corner tl">SYS.RENDER // ONLINE</div>
+  <div class="corner br">1080P · 30FPS · LOCAL</div>
+  <div class="scanlines"></div>
+  <div class="vignette"></div>
+</body>
+</html>

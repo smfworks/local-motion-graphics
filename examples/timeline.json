@@ -1,0 +1,68 @@
+{
+ "fps": 30,
+ "w": 1920,
+ "h": 1080,
+ "xfade": 0.4,
+ "lead": 0.5,
+ "tail": 0.9,
+ "total": 86.069,
+ "frames": 2583,
+ "scenes": [
+  {
+   "scene": 1,
+   "start": 0.0,
+   "dur": 11.292,
+   "wav_at": 0.5,
+   "wav_dur": 9.891700680272109,
+   "wav": "/home/mikesai1/workspace/hermes-qwen-motion/audio/scene1.wav"
+  },
+  {
+   "scene": 2,
+   "start": 10.892,
+   "dur": 19.047,
+   "wav_at": 11.392,
+   "wav_dur": 17.647165532879818,
+   "wav": "/home/mikesai1/workspace/hermes-qwen-motion/audio/scene2.wav"
+  },
+  {
+   "scene": 3,
+   "start": 29.539,
+   "dur": 13.521,
+   "wav_at": 30.039,
+   "wav_dur": 12.120816326530612,
+   "wav": "/home/mikesai1/workspace/hermes-qwen-motion/audio/scene3.wav"
+  },
+  {
+   "scene": 4,
+   "start": 42.66,
+   "dur": 10.781,
+   "wav_at": 43.16,
+   "wav_dur": 9.380861678004536,
+   "wav": "/home/mikesai1/workspace/hermes-qwen-motion/audio/scene4.wav"
+  },
+  {
+   "scene": 5,
+   "start": 53.041,
+   "dur": 10.595,
+   "wav_at": 53.541,
+   "wav_dur": 9.195102040816327,
+   "wav": "/home/mikesai1/workspace/hermes-qwen-motion/audio/scene5.wav"
+  },
+  {
+   "scene": 6,
+   "start": 63.236,
+   "dur": 9.713,
+   "wav_at": 63.736,
+   "wav_dur": 8.312743764172335,
+   "wav": "/home/mikesai1/workspace/hermes-qwen-motion/audio/scene6.wav"
+  },
+  {
+   "scene": 7,
+   "start": 72.548,
+   "dur": 13.521,
+   "wav_at": 73.048,
+   "wav_dur": 12.120816326530612,
+   "wav": "/home/mikesai1/workspace/hermes-qwen-motion/audio/scene7.wav"
+  }
+ ]
+}

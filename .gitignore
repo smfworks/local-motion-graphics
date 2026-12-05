@@ -1,0 +1,10 @@
+# generated media — regenerate with the recipe, don't commit
+frames/
+audio/*.wav
+audio/mix.wav
+*.mp4
+render/smoke/
+render/check_*.jpg
+__pycache__/
+*.pyc
+.DS_Store

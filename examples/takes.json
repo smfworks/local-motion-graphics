@@ -1,0 +1,65 @@
+[
+ {
+  "scene": 1,
+  "id": "1205-081421-ecdc95",
+  "wav": "/home/mikesai1/workspace/hermes-qwen-motion/audio/scene1.wav",
+  "duration": 9.891700680272109,
+  "verify_matched": 21,
+  "verify_words": 21,
+  "text": "What if one sentence could become a finished motion graphics video? Written, coded, rendered, and voiced, entirely on hardware you own?"
+ },
+ {
+  "scene": 2,
+  "id": "1205-081440-728b67",
+  "wav": "/home/mikesai1/workspace/hermes-qwen-motion/audio/scene2.wav",
+  "duration": 17.647165532879818,
+  "verify_matched": 40,
+  "verify_words": 40,
+  "text": "Meet the crew. Hermes Agent is the director. It plans, it writes code, it runs the tools, and it checks its own work. And the mind behind it is Qwen: thirty-five billion parameters, running locally on a DGX Spark."
+ },
+ {
+  "scene": 3,
+  "id": "1205-081507-00df5a",
+  "wav": "/home/mikesai1/workspace/hermes-qwen-motion/audio/scene3.wav",
+  "duration": 12.120816326530612,
+  "verify_matched": 31,
+  "verify_words": 31,
+  "text": "Here's the loop. Qwen writes the storyboard. Qwen writes the code that draws every single frame. Then Hermes runs the renderer, frame by frame, and stitches it all together with ffmpeg."
+ },
+ {
+  "scene": 4,
+  "id": "1205-081528-01eaaf",
+  "wav": "/home/mikesai1/workspace/hermes-qwen-motion/audio/scene4.wav",
+  "duration": 9.380861678004536,
+  "verify_matched": 24,
+  "verify_words": 24,
+  "text": "No render farms. No per-frame fees. No waiting in a cloud queue. Just a director, a model, and a machine that never sleeps."
+ },
+ {
+  "scene": 5,
+  "id": "1205-081546-58d56d",
+  "wav": "/home/mikesai1/workspace/hermes-qwen-motion/audio/scene5.wav",
+  "duration": 9.195102040816327,
+  "verify_matched": 22,
+  "verify_words": 22,
+  "text": "And nothing ships unchecked. Every scene is measured. Every frame is verified. If something's off, Qwen revises, and the loop runs again."
+ },
+ {
+  "scene": 6,
+  "id": "1205-081604-3c609a",
+  "wav": "/home/mikesai1/workspace/hermes-qwen-motion/audio/scene6.wav",
+  "duration": 8.312743764172335,
+  "verify_matched": 19,
+  "verify_words": 19,
+  "text": "Because it all runs on hardware you own, your ideas stay yours. Private. Fast. And unlimited, by anyone's quota."
+ },
+ {
+  "scene": 7,
+  "id": "1205-081622-da6a70",
+  "wav": "/home/mikesai1/workspace/hermes-qwen-motion/audio/scene7.wav",
+  "duration": 12.120816326530612,
+  "verify_matched": 23,
+  "verify_words": 24,
+  "text": "Hermes, powered by Qwen. This video was made exactly that way: script, code, render, and voice, on two DGX Sparks. Motion graphics, made local."
+ }
+]
